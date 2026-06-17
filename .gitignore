@@ -1,0 +1,9 @@
+.nimcache/
+nimcache/
+.crown/
+*.db
+data/
+.env
+.env.local
+logs/
+*.log

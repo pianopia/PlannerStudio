@@ -1,0 +1,6 @@
+{
+  "port": 8080,
+  "tailwind": true,
+  "pwa": false,
+  "devFlags": ["-d:dev_db"]
+}
